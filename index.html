@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC Interativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="card">
+        <h1>Calculadora de IMC</h1>
+        <p>Descubra seu Índice de Massa Corporal de forma rápida.</p>
+
+        <div class="form-group">
+            <label for="peso">Peso (kg):</label>
+            <input type="number" id="peso" placeholder="Ex: 65">
+        </div>
+
+        <div class="form-group">
+            <label for="altura">Altura (m):</label>
+            <input type="number" step="0.01" id="altura" placeholder="Ex: 1.70">
+        </div>
+
+        <button id="btnCalcular">Calcular IMC</button>
+
+        <div id="resultado" class="hidden">
+            <p id="textoResultado"></p>
+        </div>
+    </main>
+
+    <!-- O 'defer' garante que o script rode após o HTML carregar -->
+    <script src="script.js" defer></script>
+</body>
+</html>
